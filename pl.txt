@@ -1,0 +1,18 @@
+>>before:
+	var a;
+	var b;
+	var c;
+>>start:
+	a = 2;
+	b = 3;
+	c = a+b;
+>>loop(0):
+	printout("insert number a");
+	getin(keyboard)==>a;
+	printout("insert number b");
+	getin(keyboard)==>b;
+	c = a+b;
+	printout("insert number b");
+>>loop(2):
+	pass
+>>function

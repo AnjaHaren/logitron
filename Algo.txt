@@ -1,0 +1,32 @@
+AND OR NO VOID
+
+Class Operation
+{
+	string name;
+	Operation val1;
+	Operation val2;
+	string operator;
+
+	function ResolveVal1(json){
+		return val1.ResolveOperation(json);
+	}
+	function ResolveVal2(json){
+		return val2.ResolveOperation(json);
+	}
+	function ResolveOperation(json){
+		switch (operator)
+			case ("AND") return ResolveVal1()&&ResolveVal2()
+			case ("OR") return ResolveVal1()||ResolveVal2()
+			case ("NO") return !ResolveVal2
+			case ("BIN") return json.name
+	}
+}
+
+Exemple
+A + (B*C) : op1
+
+A + (B*C) est une Operation (op1) avec op1.val1 = A , op1.val2 = B*C, op1.operator="OR"
+
+A est une operation (op2) avec op2.val1 = A, operator = void
+
+B*C  est une operation (op3) avec op3.val1 = B, val2 = C ,operator = "AND"

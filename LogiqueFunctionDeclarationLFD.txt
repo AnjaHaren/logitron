@@ -1,0 +1,13 @@
+<iput>
+A;
+B;
+C;
+D;
+<input-end>
+<output>
+F1 = A + B;
+F2 = F1 + C;
+<output-end>
+<command>
+shell.print(F1,F2)
+<command-end>

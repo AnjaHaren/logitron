@@ -1,0 +1,11 @@
+>>start:
+	name = Decodeur 3 to 8
+>>input:
+	A,B,C,D
+>>operation:
+	F1 = A*B,
+	F2 = A+B,
+	F3 = F1+F2
+>>output:
+	D,F1,F3
+>>end:
